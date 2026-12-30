@@ -1,0 +1,25 @@
+name: Checks
+on:
+  push:
+    paths: ['programs/**', '.github/workflows/checks.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+# The programs print lines RESULT ... and end with exit code 1 if one of their checks fails. Memory below 500 MB (limit set below).
+jobs:
+  programs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults: { run: { shell: 'bash -eo pipefail {0}' } }
+    env: { OMP_NUM_THREADS: '1', OPENBLAS_NUM_THREADS: '1' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python3 -m pip install numpy
+      - run: python3 programs/identity.py
+      - run: python3 programs/identity.py ${{ github.run_id }}
+      - run: python3 programs/slopes.py
+      - run: python3 programs/slopes.py ${{ github.run_id }}
+      - name: peak memory
+        run: /usr/bin/time -v python3 programs/identity.py 2>&1 | awk '/Maximum resident/{print; if ($NF > 500000) exit 1}'

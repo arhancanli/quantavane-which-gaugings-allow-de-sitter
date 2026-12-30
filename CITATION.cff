@@ -1,0 +1,91 @@
+cff-version: 1.2.0
+message: "If you use this paper or the programs, please cite them as below. The consistent reductions on hyperboloids that the proof uses are due to O. Hohm and H. Samtleben, arXiv:1410.8145. The list of the gauge groups was stated without proof by G. W. Gibbons and C. M. Hull, arXiv:hep-th/0111072, and expected for four dimensions by G. Dall'Agata and G. Inverso, arXiv:1112.3345."
+title: "Which gaugings SO(p,q) of maximal supergravity allow de Sitter critical points"
+authors:
+  - family-names: Canli
+    given-names: Arhan
+    affiliation: Quantavane
+    email: arhan@quantavane.com
+date-released: 2026-12-30
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/arhancanli/quantavane-which-gaugings-allow-de-sitter"
+preferred-citation:
+  type: article
+  title: "Which gaugings SO(p,q) of maximal supergravity allow de Sitter critical points"
+  authors:
+    - family-names: Canli
+      given-names: Arhan
+      affiliation: Quantavane
+  year: 2026
+  url: "https://github.com/arhancanli/quantavane-which-gaugings-allow-de-sitter"
+references:
+  - type: article
+    title: "Consistent Kaluza-Klein truncations via exceptional field theory"
+    authors:
+      - family-names: "Hohm"
+        given-names: "Olaf"
+      - family-names: "Samtleben"
+        given-names: "Henning"
+    year: 2014
+    url: "https://arxiv.org/abs/1410.8145"
+  - type: article
+    title: "On the vacua of N=8 gauged supergravity in 4 dimensions"
+    authors:
+      - family-names: "Dall'Agata"
+        given-names: "Gianguido"
+      - family-names: "Inverso"
+        given-names: "Gianluca"
+    year: 2012
+    url: "https://arxiv.org/abs/1112.3345"
+  - type: article
+    title: "De Sitter space from warped supergravity solutions"
+    authors:
+      - family-names: "Gibbons"
+        given-names: "Gary W."
+      - family-names: "Hull"
+        given-names: "Christopher M."
+    year: 2001
+    url: "https://arxiv.org/abs/hep-th/0111072"
+  - type: article
+    title: "Ghost-free de Sitter supergravities as consistent reductions of string and M-theory"
+    authors:
+      - family-names: "Cvetic"
+        given-names: "Mirjam"
+      - family-names: "Gibbons"
+        given-names: "Gary W."
+      - family-names: "Pope"
+        given-names: "Christopher N."
+    year: 2004
+    url: "https://arxiv.org/abs/hep-th/0401151"
+  - type: article
+    title: "Consistent type IIB reductions to maximal 5D supergravity"
+    authors:
+      - family-names: "Baguet"
+        given-names: "Arnaud"
+      - family-names: "Hohm"
+        given-names: "Olaf"
+      - family-names: "Samtleben"
+        given-names: "Henning"
+    year: 2015
+    url: "https://arxiv.org/abs/1506.01385"
+  - type: article
+    title: "A warped product version of the Cheeger-Gromoll splitting theorem"
+    authors:
+      - family-names: "Wylie"
+        given-names: "William"
+    year: 2015
+    url: "https://arxiv.org/abs/1506.03800"
+  - type: article
+    title: "Gravity from thermodynamics: optimal transport and negative effective dimensions"
+    authors:
+      - family-names: "De Luca"
+        given-names: "G. Bruno"
+      - family-names: "De Ponti"
+        given-names: "Nicolò"
+      - family-names: "Mondino"
+        given-names: "Andrea"
+      - family-names: "Tomasiello"
+        given-names: "Alessandro"
+    year: 2022
+    url: "https://arxiv.org/abs/2212.02511"

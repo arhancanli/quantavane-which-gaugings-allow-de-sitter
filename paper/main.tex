@@ -1,0 +1,250 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=2.3cm,top=2cm,bottom=2.1cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,url}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}\newtheorem{proposition}[theorem]{Proposition}\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\R}{\mathbb R}\newcommand{\half}{\tfrac12}\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Ric}{\operatorname{Ric}}\newcommand{\Hess}{\operatorname{Hess}}\newcommand{\eps}{\varepsilon}
+\newcommand{\Mm}{\mathcal M}\newcommand{\sm}{\mathfrak}
+\emergencystretch=1.5em
+\title{\vspace{-8mm}Which gaugings $SO(p,q)$ of maximal supergravity\\allow de Sitter critical points}
+\author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
+\date{Preprint, 30 December 2026, version 1.0}
+\begin{document}
+\maketitle
+\begin{abstract}
+Maximal supergravity in $d=4,5,7$ dimensions has gaugings with gauge group $SO(p,q)$, $p+q=8,6,5$. We prove, for the classical potential $V$ of all $70$, $42$, $14$ scalars and without assuming a symmetry, that critical points with $V>0$ exist exactly if $p,q\ge3$; for $d=4$ this holds for the theories without dyonic parameter ($c=0$). This list is in print without proof: Gibbons and Hull state it within an ansatz, and Dall'Agata and Inverso expected it for $d=4$; for diagonal scalar matrices Cveti\v c, Gibbons and Pope found the critical points. For $d=7$ the absence was known, and only the bound for the slope is added. For $q=1$ we show $|\nabla V|>c_dV$ wherever $V\ge0$, with $c_d=2/\sqrt{(d-1)(d-2)}$ (canonical fields, $M_{\rm Planck}=1$), so $V<0$ at every critical point. For $q=2$ we show $|\nabla V|\ge c_dV$ everywhere, and $c_d$ is sharp. The proof uses the lift to ten or eleven dimensions on hyperboloids (Hull and Warner; Hohm and Samtleben). If $V\ge0$ at a critical point, a weighted Ricci tensor of the internal space is not negative, and this excludes a line, an infinite curve all of whose segments are shortest. For $q=1$ the hyperboloid has two ends, hence a line. For $q=2$ we use shortest curves that wind around the null cone. \emph{Other gaugings are not covered, and there $V>0$ occurs:} for $SO^*(6)$ in $d=5$, and numerically for $SO(6,2)$ with $c=0.65$. Open: $V=0$ for $q=2$.
+\end{abstract}
+
+\section{The result}\label{res}
+Let $(d,N)$ be $(4,8)$, $(5,6)$ or $(7,5)$. Maximal supergravity in $d$ dimensions has $70$, $42$, $14$ scalar fields, with values in $E_{7(7)}/SU(8)$, $E_{6(6)}/USp(8)$, $SL(5)/SO(5)$ (the compact groups up to a finite group). An invertible real symmetric $N\times N$ matrix $\eta$ with $p$ positive and $q$ negative eigenvalues defines a gauging with gauge group $SO(p,q)$, $p+q=N$. For $d=4$ this is the gauging by the $28$ electric vector fields of the $SL(8)$ frame. The other gaugings of the same groups with a dyonic parameter $c\ne0$ \cite{DI1,DIT} are \emph{not} meant, unless we say so. Since $\eta$ and $-\eta$ define the same theory, we may take $p\ge q$. The classical potential $V$ of all scalars is normalised by $M_{\rm Planck}=1$ and canonical fields,
+\[\mathcal L=\half R-\half|\partial\varphi|^2-V ,\qquad c_d:=\frac{2}{\sqrt{(d-1)(d-2)}}=0.8164\ldots,\;0.5773\ldots,\;0.3651\ldots\quad(d=4,5,7).\]
+
+\begin{theorem}\label{main}Consider the gauge group $SO(p,q)$, $p\ge q$, in $d=4$ ($p+q=8$, $c=0$), $d=5$ ($p+q=6$) or $d=7$ ($p+q=5$).
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item[(a)] If $q=1$, then $|\nabla V|>c_d\,V$ at every point of the scalar manifold with $V\ge0$. So $V<0$ at every critical point.
+\item[(b)] If $q=2$, then $|\nabla V|\ge c_d\,V$ at every point. So $V\le0$ at every critical point. The constant is sharp: the infimum of $|\nabla V|/V$ over the points with $V>0$ is $c_d$.
+\end{itemize}\end{theorem}
+
+A symmetric matrix $\eta$ with $p$ positive, $q$ negative and $r$ zero eigenvalues, $p+q+r=N$, defines a gauging with the gauge group $CSO(p,q,r)$, which is $SO(p,q)$ for $r=0$. For this family of gaugings we get a complete answer:
+\begin{corollary}\label{cor}Consider the gaugings that are given by a symmetric matrix $\eta$ as above, with gauge group $CSO(p,q,r)$, $p+q+r=N$ ($c=0$ for $d=4$). A critical point with $V>0$ exists if and only if $r=0$, $p\ge3$ and $q\ge3$: for $SO(5,3)$ and $SO(4,4)$ in $d=4$, for $SO(3,3)$ in $d=5$, for no group in $d=7$.\end{corollary}
+\begin{proof}Let $r=0$. For $q=0$ it is known that $V<0$ at every critical point (Section~\ref{known}). For $q=1,2$ use the theorem. For $SO(5,3)$, $SO(4,4)$, $SO(3,3)$ critical points with $V>0$ are known \cite{HW,GRW}; see Section~\ref{table}. Let $r\ge1$. This case is known: with $t=\mathrm{diag}(e^{rs}\mathbf1_{p+q},e^{-(p+q)s}\mathbf1_r)\in SL(N)$ we have $t\eta t=e^{2rs}\eta$, so the isometries of the scalar manifold given by $t$ multiply $V$ by $e^{4rs}$. Hence $V=0$ at every critical point; compare \cite[(4.15), (4.16)]{DI1}.\end{proof}
+\emph{This is a statement about this family only.} Other gaugings of maximal supergravity do have critical points with $V>0$: in $d=5$ the one with gauge group $SO^*(6)$, whose algebra is $\sm{su}(3,1)$ \cite{DIP}, and in $d=4$, found numerically, the $SO(6,2)$ theory for some $c\ne0$, see below.
+
+\emph{The list is not ours.} Gibbons and Hull \cite[Section~1]{GH} wrote in 2001, about solutions with constant scalars and the lifts that they consider: ``solutions with $\Lambda>0$ arise for the $D=4$ gaugings with gauge groups $G=SO(4,4)$ and $SO(5,3)$, and for the $D=5$ gauging with $G=SO(3,3)$'', and, after a remark on $\Lambda=0$, ``For the other gaugings, there are no Einstein space solutions with constant scalars''. They give no proof, and their ansatz for the internal metric contains only scalars of $SL(N)/SO(N)$. On $SL(N)/SO(N)$ the critical points are known from the work of Cveti\v c, Gibbons and Pope \cite[Section~2]{CGP} and, for $d=4$, of Kodama and Nozawa \cite{KN1} (Section~\ref{table}). For $d=4$ Dall'Agata and Inverso came to the same expectation as Gibbons and Hull. They compute $V$ at the origin of the scalar manifold and write \cite[Section~3]{DI1}: ``This means that we should expect de Sitter vacua only for $SO(5,3)$ and $SO(4,4)$ gaugings and Minkowski vacua only for $SO(6,2)$.'' They add that other points of the scalar manifold may behave differently: ``Although this implies that we do not have a conclusive a priori argument for the value of the cosmological constant, this simple observation explains why most of the vacua found so far respect this pattern''. The theorem is such an argument for $c=0$. For $d=7$ the absence of critical points with $V>0$ was known, too \cite{PPNW}, and only the bound for the slope is added here. More on earlier work is in Section~\ref{known}.
+
+The theorem cannot be extended to all $c$. \emph{For $SO(6,2)$ with $c=0.65$ there is a critical point with $V>0$} (found numerically, \cite{C3}; we recompute it, Section~\ref{prog}).
+
+For $d=5$ there is a statement about all gaugings, but it is not by hand.
+\begin{corollary}[computer-assisted, because of the theorem of \cite{C5} that it uses]\label{five}Consider all gaugings of maximal supergravity in $d=5$ that have an action. A critical point with $V>0$ exists only if the gauge algebra is $\sm{so}(3,3)$ or $\sm{su}(3,1)$, and in both cases there is one.\end{corollary}
+\begin{proof}By the computer-assisted theorem of \cite{C5} a critical point with $V\ne0$ requires one of the algebras $\sm{so}(6)$, $\sm{so}(5,1)$, $\sm{so}(4,2)$, $\sm{so}(3,3)$, $\sm{su}(3,1)$. For the first three $V>0$ is excluded by \cite{C6} and Theorem~\ref{main}; by \cite[Lemma~2]{C5dS} the gaugings with $\sm{so}(p,q)$ are those of Theorem~\ref{main}, up to $E_{6(6)}$. For the last two such points are known \cite{GRW,DIP}.\end{proof}
+Our earlier paper \cite{C5dS} on $\sm{so}(5,1)$ and $\sm{so}(4,2)$ proves the absence of critical points with $V>0$ with a computer and under a bound on $20$ of the $42$ scalars. Theorem~\ref{main} removes the bound, and its proof is by hand.
+
+\section{The idea}\label{idea}
+The $SO(8)$ theory in four dimensions is eleven-dimensional supergravity on the sphere $S^7=\{\eta(y,y)=1\}\subset\R^8$, $\eta=\mathbf 1$. For the other signatures the sphere is replaced by a hyperboloid. A critical point of $V$ is then a warped product of a space-time of constant curvature, with cosmological constant $V$, and a hyperboloid with a metric $G$. The equations of supergravity say that a certain weighted Ricci tensor of $G$ is at least $\frac{2}{d-2}VG$.
+
+A space whose Ricci tensor is not negative cannot be large in two opposite directions, unless it is a product. The exact statement is the splitting theorem \cite{CG}. It speaks about a \emph{line}: an infinite curve such that each of its segments is a shortest curve between its ends. So for $V\ge0$ the internal space has no line, or it splits. We show: for $q=1$ the hyperboloid is $S^{N-2}\times\R$. It has two ends, and a complete space with two ends always contains a line. It does not split, because the warp factor is not constant along the line. So $V<0$.
+
+For $q\ge2$ the hyperboloid $S^{p-1}\times\R^q$ has one end, and there need not be a line. But the inequality for the Ricci tensor is local and algebraic, and it holds as well on the null cone $\eta(y,y)=0$, which is $S^{p-1}\times S^{q-1}\times\R$. For $q=2$ there is a circle. We unwind it and look at a shortest curve that winds $n$ times around it. For large $n$ it does the work of a line. For $p,q\ge3$ there is no such circle. The two spheres have positive curvature, and this is where the known points with $V>0$ sit.
+
+At points of the scalar manifold that are not critical the inequality has one more term, a derivative of $V$. This gives the bound for the slope.
+
+\section{The internal geometry}\label{geo}
+\paragraph{Vector fields.} Let $\eta$ be a real symmetric $N\times N$ matrix; for Theorem~\ref{main} it is invertible. For $y\in\R^N$ put $z=\eta y$, a covector. The vector fields
+\begin{equation}\label{K}K_{AB}=z_A\partial_B-z_B\partial_A\end{equation}
+generate the action of the gauge group on $\R^N$. For a covector $\xi$ we have $\xi(K_{AB})=(z\wedge\xi)_{AB}$. This is zero only if $\xi$ is a multiple of $z$. So for $z\ne0$ the orbit $\Mm$ of $y$ under the connected gauge group $\mathcal G$ is a connected component of a level set of $\eta(y,y)$ (without the points where $\eta y=0$), of dimension $N-1$, and its covectors at $y$ are the $\xi$ modulo $z$.
+
+\paragraph{The metric.} The vector fields of the $d$-dimensional theory form a representation of the global symmetry group, of dimension $56$, $27$, $10$. The representation contains the two-forms $z\wedge\xi$ of $\R^N$, on which $SL(N)$ acts. A point of the scalar manifold is represented by a group element $g$ up to the compact group on the left, and gives a scalar product $\langle\zeta,\zeta\rangle_g=|g\zeta|^2$ on this representation. We define a metric $G$ on $\Mm$ by its inverse, and a function $\phi$ by a measure:
+\begin{equation}\label{G}G^{-1}(\xi,\xi)=\langle z\wedge\xi,\,z\wedge\xi\rangle_g ,\qquad e^{-\phi}\,d\mathrm{vol}_G=d\mu .\end{equation}
+Here $\mu$ is the invariant measure on $\Mm$, given by $d^Ny=d\mu\;d(\half\eta(y,y))$. In other words, $G^{-1}=\sum m^{ab}K_aK_b$ with the constant positive matrix $m^{ab}$ of the scalar product on the two-forms.
+
+If $g\in SL(N)$, the scalar product on two-forms comes from a scalar product $M$ on covectors with $\det M=1$. We may take $M=\mathbf1$ after a linear change of the coordinates $y$, which replaces $\eta$ by the \emph{dressed} matrix $\theta$, a symmetric matrix of the same signature. Then $G^{-1}(\xi,\xi)=|z|^2|\xi|^2-(z\cdot\xi)^2$ with $z=\theta y$. Since $z$ is normal to the level set, this means
+\begin{equation}\label{Gsl}G=\frac{1}{|z|^2}\,G_{\rm ind},\qquad\phi=-(N-2)\log|z| ,\end{equation}
+where $G_{\rm ind}$ is the metric induced from the Euclidean space $\R^N$. (The measures are $d\mathrm{vol}_G=|z|^{-(N-1)}dA$ and $d\mu=dA/|z|$.) The potential on these scalars and the canonical norm are
+\begin{equation}\label{V}V=\tfrac14\bigl[2\Tr\theta^2-(\Tr\theta)^2\bigr],\qquad|Y|^2=\Tr Y^2\ \hbox{ for }\ \theta\mapsto e^{hY}\theta e^{hY},\quad Y=Y^t,\ \Tr Y=0 .\end{equation}
+At $\theta=\mathbf1$ this gives $V=-12,-6,-\frac{15}4$ and the known $m^2L^2=-2,-4,-8$ for these scalars.
+
+\begin{lemma}\label{global}(i) $(\Mm,G)$ is complete. (ii) If $g$ is replaced by another point of the scalar manifold, $\phi$ changes by a bounded function.\end{lemma}
+\begin{proof}(i) Let $R_a$ be the right-invariant vector fields on $\mathcal G$ that project to $K_a$ under $\pi:\mathcal G\to\Mm$, $\pi(h)=hy$. The metric with inverse $\sum m^{ab}R_aR_b$ is right-invariant, so it is complete. For a covector $\xi$ the lengths of $\xi$ and $\pi^*\xi$ agree, so $\pi$ is a Riemannian submersion, and its image is complete. (ii) Two scalar products on a space of finite dimension satisfy $\lambda\langle\,,\rangle_g\le\langle\,,\rangle_{g'}\le\Lambda\langle\,,\rangle_g$ with constants $0<\lambda\le\Lambda$. So the inverse metrics satisfy the same inequalities at every $y$, and $\phi$, which is $\half\log\det G$ up to a function that does not depend on $g$, changes by at most $\frac{N-1}2\max(|\log\lambda|,|\log\Lambda|)$.\end{proof}
+
+\section{The curvature inequality}\label{curv}
+Put $m=d+N-3$, that is, $m=9,8,9$ for $d=4,5,7$, and at a point of the scalar manifold
+\begin{equation}\label{eps}\eps:=\sqrt{\tfrac{d-1}{d-2}}\;\bigl(c_dV-|\nabla V|\bigr)=\tfrac{2}{d-2}V-\sqrt{\tfrac{d-1}{d-2}}\;|\nabla V| .\end{equation}
+\begin{proposition}\label{ineq}For every symmetric matrix $\eta$, invertible or not, every point of the scalar manifold and every $y$ with $\eta y\ne0$:
+\begin{equation}\label{I}\Ric_G+\Hess_G\phi+\tfrac1m\,d\phi\otimes d\phi\;\ge\;\eps\,G\qquad\hbox{on }\Mm .\end{equation}\end{proposition}
+Note that $\eps$ is a constant on $\Mm$, and that $\eta(y,y)=0$ is allowed. The left side is the weighted Ricci tensor with effective dimension $(N-1)-m=2-d$.
+
+\subsection{Scalars in $SL(N)/SO(N)$, by hand}
+For $d=7$ these are all scalars. Let $u$ be a tangent vector of $\Mm$ of Euclidean length $1$, so $X=|z|u$ has $G$-length $1$. Let $\nu=z/|z|$, and split $\theta$ into $t=\theta|_{\nu^\perp}$, $v=$ the part of $\theta\nu$ in $\nu^\perp$, and $\tau=\theta(\nu,\nu)$. Put $T=\Tr t$ and $w=\log|z|$, so that $G=e^{-2w}G_{\rm ind}$, $\phi=-(N-2)w$. The dimension of $\Mm$ is $N-1$. The formulas for a conformal change of the metric give
+\begin{align*}\Ric_G&=\Ric_{\rm ind}+(N-3)(\Hess w+dw^2)+\bigl(\Delta w-(N-3)|dw|^2\bigr)G_{\rm ind},\\
+\Hess_G\phi&=-(N-2)\bigl(\Hess w+2dw^2-|dw|^2G_{\rm ind}\bigr),\end{align*}
+where the operators on the right belong to $G_{\rm ind}$. In all three cases $(N-2)^2/m=N-4$. So the left side of (\ref{I}), applied to $X$, is
+\[|z|^2\bigl[\Ric_{\rm ind}(u,u)-\Hess w(u,u)-3\,dw(u)^2+\Delta w+|dw|^2\bigr].\]
+The second fundamental form of $\Mm$ in $\R^N$ is $t/|z|$, and $w=\half\log|\theta y|^2$. The Gauss equation and the rule $\Hess w(u,u)=\partial_u\partial_uw-(\partial_\nu w)\,t(u,u)/|z|$ for a level set give
+\begin{align*}|z|^2\Ric_{\rm ind}(u,u)&=T\,t(u,u)-|tu|^2,&|z|\,dw(u)&=v\cdot u,&|z|^2|dw|^2&=|v|^2,\\
+|z|^2\Hess w(u,u)&=|tu|^2-(v\cdot u)^2-\tau\,t(u,u),&|z|^2\Delta w&=\Tr t^2-|v|^2-\tau T.\end{align*}
+Hence the left side is
+\begin{equation}\label{left}(T+\tau)\,t(u,u)-2|tu|^2-2(v\cdot u)^2+\Tr t^2-\tau T .\end{equation}
+Now let $D=\frac2N\mathbf1-uu^t-\nu\nu^t$, a symmetric traceless matrix, and $W=2\theta^2-\theta\Tr\theta$. By (\ref{V}) the derivative of $V$ along $D$ is $d_DV=\Tr DW$, and $\Tr W=4V$. In all three cases $\frac1{2(d-2)}+\frac2N=\half$. So
+\begin{equation}\label{right}\tfrac2{d-2}V+d_DV=2V-W(u,u)-W(\nu,\nu),\end{equation}
+and if $2V=\Tr\theta^2-\half(\Tr\theta)^2$ and $W$ are written in terms of $t,v,\tau$, the sum of (\ref{right}) and $\half f^2$, $f:=T-\tau$, is equal to (\ref{left}). The result is the identity
+\begin{equation}\label{id}\Ric_G(X,X)+\Hess_G\phi(X,X)+\tfrac1md\phi(X)^2=\tfrac2{d-2}V+d_DV+\half f^2 .\end{equation}
+Since $|D|^2=2(N-2)/N=(d-1)/(d-2)$, the right side is at least $\eps$. This proves (\ref{I}) for these scalars. No lift was used, and no assumption on $\theta$.
+
+\subsection{All scalars}
+For $d=4$ and $d=5$ there are scalars outside $SL(N)/SO(N)$, and we use the lift.
+
+\emph{What is cited.} Let $\eta$ be invertible, with $p\ge1$ positive eigenvalues. Hohm and Samtleben \cite[Sections~4.2.1 and 4.3]{HS} prove that every solution of the $d$-dimensional theory with gauge group $SO(p,q)$ ($c=0$ for $d=4$) lifts to a solution of eleven-dimensional supergravity ($d=4$) or type IIB supergravity ($d=5$; for this case see also \cite{BHS}, with all formulas) on the part of the hyperboloid $\eta(y,y)=1$ with $y^0>0$, where $y^0$ is a coordinate with $\eta_{00}>0$. If only the metric $ds_d^2$ and the scalars are different from zero, the metric of the lift is
+\begin{equation}\label{lift}ds^2=e^{2A}\bigl(ds_d^2+G\bigr),\qquad\phi=-mA ,\end{equation}
+with $G$ and $\phi$ from (\ref{G}). To read this off from \cite{HS}: the vector parts of the generalised frame are $\rho^{-1}(U^{-1})_{[A}{}^0(U^{-1})_{B]}{}^i\partial_i$ up to a constant; with (4.18) and (4.26) there they are the fields (\ref{K}) in the coordinates $y^i$ of the hyperboloid. The scalar matrix gives $(\det g)^{-1/(d-2)}g^{ij}$ by (4.58) there, the warp factor is $e^{2A}=\rho^{-2}(\det g)^{-1/(d-2)}$ by (3.5), and $\rho^{-(d-2)}=(1-v)^{-1/2}=1/y^0$, in the notation used there, is the density of $\mu$. The constant is fixed by the round spheres: for $\theta=\mathbf1$ the metric $G$ is that of the unit sphere, and $V=-12,-6$ belongs to the anti-de Sitter radius $\half,1$, as in $AdS_4\times S^7$ and $AdS_5\times S^5$. For $g=1$ the internal metric $e^{2A}G$ is $|z|^{-4/(N-2)}G_{\rm ind}$, and this is (4.61) there.
+
+\emph{A time-dependent solution.} Take any point of the scalar manifold and solve the $d$-dimensional equations with $ds_d^2=-ds^2+a(s)^2d\sigma_k^2$, where $s$ is time, $d\sigma_k^2$ has constant curvature $k=2V/((d-1)(d-2))$, and at $s=0$: $a=1$, $a'=0$, the scalars are at the given point, and their velocity is zero. The constraint holds at $s=0$. The vector fields can be put to zero: their sources are the momenta of the scalars along the gauge symmetries. These are zero at $s=0$ and are conserved, because $V$ is gauge invariant. The other tensor fields of the theory are zero, too. At $s=0$ we have $\varphi''=-\nabla V$, and the Ricci tensor of $ds_d^2$ in a unit direction $e$ of space is $\frac2{d-2}V$.
+
+Now compare, at $s=0$, the higher-dimensional equations $R_{MN}=\ldots$ in the internal direction $X$ of $G$-length $1$ and in the direction $e$. The conformal change from $ds_d^2+G$ to $ds^2$ in $d+N-1=m+2$ dimensions adds $-m(\Hess A-dA\otimes dA)=\Hess\phi+\frac1md\phi\otimes d\phi$ and a multiple of the metric, which drops out of the difference. The metric $G$ depends on time through the scalars. Its velocity is zero, and its second derivative adds $\half G''(X,X)$ to the Ricci tensor. With $\xi=G(X,\cdot)$ and the function $F:=\half\langle z\wedge\xi,z\wedge\xi\rangle_g$ of the scalars, for fixed $y$ and $\xi$, we get
+\[\half G''(X,X)=-\half\tfrac{d^2}{ds^2}G^{-1}(\xi,\xi)=-\tfrac{d^2}{ds^2}F=\langle\nabla F,\nabla V\rangle .\]
+So the difference of the two components is
+\begin{equation}\label{diff}\Ric_G(X,X)+\langle\nabla F,\nabla V\rangle+\Hess_G\phi(X,X)+\tfrac1md\phi(X)^2-\tfrac2{d-2}V=\hbox{(contribution of the other fields)} .\end{equation}
+The right side is not negative. To see this we first show: \emph{at $s=0$ a component of a field strength of the lift is zero, unless it has only internal indices or contains all $d$ directions of space-time.} Let $x_0$ be a point of space and $e_1,\ldots,e_{d-1}$ orthonormal directions there. Let $\sigma_i$ be the map that sends $s$ to $-s$ and reflects the space $d\sigma_k^2$ in the totally geodesic hypersurface through $x_0$ orthogonal to $e_i$. It preserves $ds_d^2$ and the scalars: the equations are invariant under $s\to-s$ and all velocities are zero at $s=0$, so $a$ and the scalars are even functions of $s$. It also preserves the orientation of space-time. The formulas of the lift are covariant under such maps, because the twist matrix and $\rho$ depend only on the internal coordinates, and space-time enters only through the fields, their derivatives and the totally antisymmetric tensor. So the field strengths of the lift are invariant under $\sigma_i$. At $x_0$ and $s=0$ the differential of $\sigma_i$ changes the sign of $\partial_s$ and of $e_i$ and of no other direction. So a component that contains exactly one of these two directions is zero. This holds for every $i$, and hence a component that is not zero contains all of $\partial_s,e_1,\ldots,e_{d-1}$ or none of them. For example, the component of the four-form with three directions of space and one internal direction is zero. (It is dual to a component of the seven-form with $\partial_s$ and six internal directions, which is linear in the velocities.) In type IIB only the five-form has enough indices to contain all five directions of space-time.
+
+In eleven dimensions $R_{MN}=\frac1{12}F_{MPQR}F_N{}^{PQR}-\frac1{144}g_{MN}F^2$. With $F=f\,\mathrm{vol}_4+F_{(4)}$, $F_{(4)}$ internal, the right side is $\half f^2+\frac1{12}|\iota_XF_{(4)}|^2$, with lengths in the metric $ds_d^2+G$ and positive factors absorbed in $f$ and $F_{(4)}$. In type IIB, in the Einstein frame, the self-dual five-form gives a term $\half f^2$ in the same way, the two three-forms are internal and give squares of $\iota_X$ of them with a positive matrix, and the axio-dilaton gives the square of its derivative along $X$.
+
+\emph{The gradient of $F$.} We claim $|\nabla F|^2=\frac{d-1}{d-2}$. Let $\zeta=g(z\wedge\xi)$, a unit vector. For a unit vector $Y$ of the noncompact part of the Lie algebra, $\langle\nabla F,Y\rangle=\langle\zeta,Y\zeta\rangle$. The two-forms $z\wedge\xi$ lie in the orbit of the highest weight vectors of the representation. By the Iwasawa decomposition every unit vector of this orbit is the image of one unit highest weight vector under the compact group. So we may take $\zeta=e^1\wedge e^2$. It is a weight vector for the diagonal matrices of $SL(N)$ (for $d=5$ together with those of $SL(2)$, where its weight is $0$), so $\langle\zeta,Y\zeta\rangle=0$ if $Y$ belongs to a sum of two opposite root spaces, and $\nabla F$ is the diagonal matrix $\mathrm{diag}(1,1,0,\ldots,0)-\frac2N\mathbf1$. Its length squared is $2(N-2)/N=(d-1)/(d-2)$.
+
+With (\ref{diff}) this proves (\ref{I}) for all scalars, at the points $y$ with $\eta(y,y)=1$, for invertible $\eta$. (For $p\ge2$ the gauge group moves every such point to one with $y^0>0$. For $p=1$ the map $y\mapsto-y$ does, which commutes with the $K_{AB}$.) By the dilations $y\mapsto ty$, which commute with the $K_{AB}$, too, it holds if $\eta(y,y)>0$.
+
+\subsection{The null cone and the other level sets}
+Fix the scalars, the covectors $z\ne0$ and $\xi$, and let $\eta$ vary; $y$ is a point with $\eta y=z$. We claim that the left side of (\ref{I}), applied to $X$, minus $\frac2{d-2}V+d_DV$, $D=-\nabla F$, is a homogeneous quadratic form $Q(\eta)$. For $V$ and $d_DV$ this is clear, because $V$ is quadratic in the embedding tensor and $D$ does not contain $\eta$. For the left side choose a basis such that $z=e^N$ is the last basis covector. Near $y$ the coordinates $x^i$, the changes of $y^i$ for $i<N$, are coordinates on $\Mm$, and
+\[z_A(x)=\delta_{AN}+\eta_{Aj}x^j-\half\eta_{AN}\,\eta_{ij}x^ix^j+O(x^3),\quad G^{ij}(x)=\langle z\wedge e^i,z\wedge e^j\rangle_g,\quad\phi=\half\log\det(G_{ij})+\log z_N .\]
+So the Taylor coefficients of order $n\le2$ of $G$ and $\phi$ at $x=0$ are homogeneous polynomials of degree $n$ in $\eta$. The left side of (\ref{I}) contains two derivatives in every term, and it is therefore a homogeneous quadratic polynomial in $\eta$. Neither $\eta(y,y)$ nor $\eta^{-1}$ occurs in it.
+
+We know that $Q(\eta)\ge0$ for all invertible $\eta$ with $\eta(y,y)=\eta^{-1}(z,z)>0$. If $\eta^{-1}(z,z)<0$, then $-\eta$ is of this kind, and $Q(\eta)=Q(-\eta)\ge0$. The matrices of these two kinds are dense in the symmetric matrices, and $Q$ is continuous. So $Q(\eta)\ge0$ for all symmetric $\eta$, and with $|d_DV|\le\sqrt{(d-1)/(d-2)}\,|\nabla V|$ this is Proposition~\ref{ineq}. \hfill$\square$
+
+\section{One negative direction}\label{one}
+\begin{lemma}\label{second}Let $\gamma:[a,b]\to\Mm$ be a shortest curve of unit speed, $k$ a continuous, piecewise smooth function with $k(a)=k(b)=0$, and $\psi=e^{2\phi/(N-2)}$. Then along $\gamma$, with $\phi'=\frac d{ds}\phi(\gamma(s))$,
+\begin{equation}\label{II}0\le\int_a^b\psi\,\bigl[(N-2)k'^2-(\kappa\,\phi'^2+\eps)\,k^2\bigr]ds,\qquad\kappa=\frac{d-1}{(N-2)\,m}>0 .\end{equation}\end{lemma}
+\begin{proof}Let $E_1,\ldots,E_{N-2}$ be parallel orthonormal fields along $\gamma$, normal to $\gamma'$. The second variation of the length in the directions $hE_i$, summed over $i$, gives $0\le\int[(N-2)h'^2-h^2\Ric_G(\gamma',\gamma')]ds$ for $h(a)=h(b)=0$. By (\ref{I}), $\Ric_G(\gamma',\gamma')\ge\eps-\phi''-\frac1m\phi'^2$. Put $h=e^{\phi/(N-2)}k$. Then
+\[(N-2)h'^2=\psi\bigl[(N-2)k'^2+2kk'\phi'+\tfrac1{N-2}k^2\phi'^2\bigr],\qquad\int h^2\phi''ds=-\int\psi\bigl[2kk'\phi'+\tfrac2{N-2}k^2\phi'^2\bigr]ds .\]
+The terms with $kk'\phi'$ cancel. The coefficient of $k^2\phi'^2$ is $\frac1{N-2}-\frac2{N-2}+\frac1m=-\kappa$.\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main} (a)] Let $q=1$ and $\Mm=\{\eta(y,y)=1\}$. For $\eta=\mathrm{diag}(1,\ldots,1,-1)$ it consists of the points $(\cosh\rho\;n,\sinh\rho)$ with $n\in S^{N-2}$, $\rho\in\R$. So it is connected, it is one orbit, and it has the two ends $\rho\to\pm\infty$. For the scalars $g=1$ (\ref{Gsl}) gives $\phi=-(N-2)\log|y|$, which goes to $-\infty$ at both ends. By Lemma~\ref{global} (ii) this is true for all scalars, and $\phi$ is bounded above.
+
+\emph{There is a line.} Join points with $\rho=-j$ and $\rho=j$ by a shortest curve. It meets the compact set $\rho=0$; let this happen at $s=0$. By completeness the distance from this set to the two end points goes to infinity with $j$. A subsequence converges to a curve $\gamma:\R\to\Mm$ of which every segment is a shortest curve. It leaves every compact set, so $\phi(\gamma(s))\to-\infty$ for $s\to\pm\infty$.
+
+Suppose that $V\ge0$ and $|\nabla V|\le c_dV$ at some point of the scalar manifold. Then $\eps\ge0$. Use Lemma~\ref{second} on $[-2L,2L]$ with $k=1$ on $[-L,L]$ and $k$ linear on the rest. Since $\psi$ is bounded, the term with $k'^2$ is at most a constant times $1/L$. For $L\to\infty$ we get $\int\psi\,\kappa\,\phi'^2ds\le0$, so $\phi$ is constant along $\gamma$. This is a contradiction.\end{proof}
+
+\section{Two negative directions}\label{two}
+\begin{proof}[Proof of Theorem~\ref{main} (b), the inequality] Let $q=2$, so $p=N-2\ge3$. Now take the null cone
+\[\Mm=\{y\ne0:\ \eta(y,y)=0\}=\{r\,(n,u):\ r>0,\ n\in S^{p-1},\ u\in S^1\}\]
+for $\eta=\mathrm{diag}(1,\ldots,1,-1,-1)$. It is connected, so it is one orbit, and Proposition~\ref{ineq} and Lemma~\ref{global} hold on it.
+
+\emph{Symmetries.} The fields $K_{AB}$ are linear, so they commute with the dilations $\delta_t:y\mapsto ty$, $t>0$. By (\ref{G}) the $\delta_t$ are isometries of $G$. Let $\widetilde\Mm=S^{p-1}\times\R\times\R_{>0}$ be the covering in which the circle of $u$ is unwound, and let $T$ be its deck transformation, one turn around the circle. The $\delta_t$ lift to $\widetilde\Mm$ and commute with $T$. The quotient of $\widetilde\Mm$ by all $\delta_t$ and $T$ is $S^{p-1}\times S^1$, which is compact.
+
+\emph{Shortest curves with $n$ turns.} Let $L_n=\inf_x\mathrm{dist}(x,T^nx)$ on $\widetilde\Mm$. The function $x\mapsto\mathrm{dist}(x,T^nx)$ is continuous and invariant under $\delta_t$ and $T$, so it takes its minimum at some $x_n$, which we may choose in a fixed compact set. Then $L_n>0$, and $L_n\to\infty$: otherwise infinitely many of the points $T^nx_n$ would lie in a bounded and hence compact set, but the angle of $u$ at $T^nx_n$ goes to infinity. Let $\gamma:[0,L]\to\widetilde\Mm$, $L=L_n$, be a shortest curve of unit speed from $x_n$ to $T^nx_n$, and continue it by $\gamma(s+L)=T^n\gamma(s)$ to all $s\in\R$. For every $s$ the distance of $\gamma(s)$ and $\gamma(s+L)=T^n\gamma(s)$ is at most $L$, the length of the curve, and at least $L_n=L$. So \emph{every segment of $\gamma$ of length $L$ is a shortest curve}. In particular $\gamma$ is a smooth geodesic. Since $\phi$ is a function on $\Mm$, it is invariant under $T$, and $\phi(\gamma(s))$ has the period $L$.
+
+\emph{The estimate.} Suppose $\eps>0$ at some point of the scalar manifold. Let $L>2$, and put $P=\int_0^L\psi\,ds$ with $\psi=e^{2\phi/(N-2)}$, which has the period $L$, too. The mean over $a\in[0,L]$ of $\int_{a-1}^{a+1}\psi\,ds$ is $2P/L$, so there is an $a$ with $\int_{a-1}^{a+1}\psi\,ds\le2P/L$. Use Lemma~\ref{second} on $[a,a+L]$, with $k$ linear from $0$ to $1$ on $[a,a+1]$ and from $1$ to $0$ on $[a+L-1,a+L]$, and $k=1$ between. By periodicity the integral of $\psi$ over these two pieces is the one over $[a-1,a+1]$. So
+\[0\le(N-2)\frac{2P}L-\eps\Bigl(P-\frac{2P}L\Bigr),\qquad\hbox{that is}\qquad\eps\,(L-2)\le2(N-2).\]
+This is false for large $n$. Hence $\eps\le0$ at every point, and this is $|\nabla V|\ge c_dV$.\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main} (b), sharpness] Let $\theta$ be a positive multiple of $\mathrm{diag}(x,\ldots,x,-1,-1)$ with $x>0$ and determinant of modulus $1$. On $SL(N)/SO(N)$ the gradient of $V$ is the traceless part of $W=2\theta^2-\theta\Tr\theta$, and it is the whole gradient (Section~\ref{table}). Up to the common factor $W$ has the $p=N-2$ eigenvalues $2x-(p-2)x^2$ and twice the eigenvalue $px$. So $V=\frac14\Tr W=px+O(x^2)>0$ for small $x$, and
+\[\frac{|\nabla V|^2}{V^2}=\frac{\Tr W^2-\frac1N(\Tr W)^2}{V^2}\ \longrightarrow\ \frac4p+2-\frac{16}N\qquad(x\to0).\]
+For $N=8,6,5$ this is $\frac23,\frac13,\frac2{15}$, that is, $c_d^2$.\end{proof}
+
+\begin{remark}[Where $p,q\ge3$ stops]\label{stop}For $SO(4,4)$ at $\theta=\eta$, where $V=4$ is critical, the cone is $S^3\times S^3\times\R$ with $G=d\rho^2+\half(dn^2+du^2)$, $r=e^\rho$, and $\phi=-6\rho$ up to a constant. The left side of (\ref{I}) is exactly $4\,G$. This space has lines, in the direction of $\rho$. The argument does not apply, because along them $\phi$ is neither bounded above nor periodic.\end{remark}
+\begin{remark}[Constants]In (a) we do not know the best constant. It is at most $4\sqrt{3/8-1/N}=2.000$, $1.825\ldots$, $1.673\ldots$ for $d=4,5,7$: take $\theta\sim\mathrm{diag}(x,\ldots,x,a,a,-1)$, $x\to0$ and then $a\to\infty$. The number $c_d$ is the one in the trans-Planckian censorship conjecture of Bedroya and Vafa \cite{BV}. That conjecture is about the decrease of potentials over long distances in field space; here the number appears in a statement about each point. See also Rudelius \cite{Rud}, who compares it with the larger constant $2/\sqrt{d-2}$ for the late-time behaviour. Along the family that shows the sharpness in (b) $V$ goes to infinity, so this family says nothing about late times.\end{remark}
+
+\section{All groups, and the critical points that are known}\label{table}
+Values of $V$ are in the units (\ref{V}). For $d=4$ always $c=0$.
+\begin{center}\small\renewcommand{\arraystretch}{1.12}\begin{tabular}{cllp{8.1cm}}
+$d$&group&critical points have&known critical points\\\hline
+$4$&$SO(8)$&$V<0$ (known)&many, most of them from numerical searches \cite{CFF}\\
+&$SO(7,1)$&$V<0$, Theorem~\ref{main} (a)&none known to us; none with symmetry $G_2$ \cite{HW}\\
+&$SO(6,2)$&$V\le0$, Theorem~\ref{main} (b)&none known to us; none with symmetry $SU(3)$ \cite{HW} (for $c=1$ there are points with $V=0$ \cite{DI1,CDIZ})\\
+&$SO(5,3)$&$V>0$ occurs&$V=4\cdot3^{1/4}$, symmetry $SO(5)\times SO(3)$ \cite{HW}\\
+&$SO(4,4)$&$V>0$ occurs&$V=4$, symmetry $SO(4)\times SO(4)$ \cite{HW}; one with $SO(3)\times SO(3)$ \cite{DI2}\\\hline
+$5$&$SO(6)$&$V<0$ (known)&many, $32$ in a numerical search \cite{BFGP}\\
+&$SO(5,1)$&$V<0$, Theorem~\ref{main} (a)&none known to us\\
+&$SO(4,2)$&$V\le0$, Theorem~\ref{main} (b)&none known to us\\
+&$SO(3,3)$&$V>0$ occurs&$V=3$, symmetry $SO(3)\times SO(3)$ \cite{GRW}\\\hline
+$7$&$SO(5)$&$V<0$ (known)&exactly two \cite{PPNW}\\
+&$SO(4,1)$, $SO(3,2)$&there is none&known \cite{PPNW}; see also below
+\end{tabular}\end{center}
+So for $SO(7,1)$, $SO(6,2)$, $SO(5,1)$ and $SO(4,2)$ the statement about critical points may concern an empty set. The bounds for the slope do not, because $V>0$ occurs for all these groups.
+
+\emph{Critical points on $SL(N)/SO(N)$.} They are known. Cveti\v c, Gibbons and Pope \cite[Section~2]{CGP} find them for the potential (\ref{V}) with any $p$ and $q$ (they take $\det\theta=1$ and so consider only even $q$), and for $d=4$ see also \cite[Section~4]{DI1} and \cite[Section~3.1]{KN1}. Here is the argument in a few lines. The other scalars do not matter: there is a symmetry of $V$ that fixes $SL(N)/SO(N)$ and changes the sign of the other scalars (for $d=5$, of $20$ of them, while the last two belong to a symmetry $SL(2)$ of $V$). So the gradient at a point of $SL(N)/SO(N)$ is tangent to it, and such a point is critical for all scalars if it is critical for these. The condition is that $2\theta^2-\theta\Tr\theta$ is a multiple of $\mathbf1$. Then $\theta$ has at most two eigenvalues, and if there are two, $l_1>0>l_2$ for $q>0$, with multiplicities $p$ and $q$, their sum is $\half\Tr\theta$, so
+\[(p-2)\,l_1+(q-2)\,l_2=0 .\]
+Since $p+q\ge5$, this needs $p\ge3$ and $q\ge3$. Then there is one solution up to a factor, and $V=-\frac N2l_1l_2>0$. This gives the values of the table for $SO(5,3)$, $SO(4,4)$, $SO(3,3)$. For $d=7$ these are all scalars, so $SO(4,1)$ and $SO(3,2)$ have no critical point. For $SO(7,1)$, $SO(6,2)$, $SO(5,1)$, $SO(4,2)$ a critical point, of either sign, has to involve the other scalars.
+
+\section{What was known}\label{known}
+\emph{The theories.} The gaugings are due to Hull \cite{Hu84} and to Hull and Warner \cite{HW} ($d=4$), G\"unaydin, Romans and Warner \cite{GRW} ($d=5$), Pernici, Pilch and van Nieuwenhuizen \cite{PPN} and the same authors with Warner \cite{PPNW} ($d=7$). There the de Sitter points of $SO(5,3)$, $SO(4,4)$ and $SO(3,3)$ were found. We could read only the abstracts of \cite{HW,GRW,PPN,PPNW}. For $d=4$ that of \cite{HW} says: ``The SO(7,1) gauging has no $G_2$-invariant critical points, the SO(6,2) theory has no SU(3) invariant critical points and the SO(5,3) gauging has only one SO(5)-invariant critical point, with positive cosmological constant''. For $d=7$ that of \cite{PPNW} says about the $SO(4,1)$ and $SO(3,2)$ gaugings: ``Their potentials have no critical points.'' For $d=5$ that of \cite{GRW} names critical points of the $SO(6)$ and $SO(3,3)$ theories.
+
+\emph{The lift.} Hull and Warner \cite{HW88} proposed that these theories come from ten and eleven dimensions with hyperboloids as internal spaces; for $S^7$ the lift is due to de Wit and Nicolai \cite{dWN,NP}. That the reductions on hyperboloids are consistent, for all scalars, was proved by Hohm and Samtleben \cite{HS}; see also Baron and Dall'Agata \cite{BD}, and Baguet, Hohm and Samtleben \cite{BHS} for all fields of type IIB supergravity. Reductions on such spaces are also studied in \cite{CGP}.
+
+\emph{De Sitter from noncompact internal spaces.} The no-go theorem of Gibbons \cite{Gi} and of Maldacena and N\'u\~nez \cite{MN} needs a compact internal space (or one of finite volume). For the groups $SO(p)$ it gives $V\le0$, and $V<0$ is known (\cite{C6} and the literature given there). Gibbons and Hull \cite{GH} explain that the points of $SO(4,4)$, $SO(5,3)$ and $SO(3,3)$ avoid the theorem because the internal space is noncompact. Their list of the gaugings with $\Lambda>0$, quoted in Section~\ref{res}, is the one of Corollary~\ref{cor}. For $d=4$ they add that ``no other critical points are known''. There is no proof for the other gaugings, no discussion of the ends of the internal space, and no bound for the slope.
+
+\emph{Sectors and classifications.} For $d=4$ Dall'Agata and Inverso \cite{DI1} expected the list, as quoted above. Kodama and Nozawa \cite{KN1} classify, for every $c$, the critical points that $SL(8)$ moves to the origin. In their list $V>0$ occurs only for $SO(4,4)$ and $SO(5,3)$, and there is no point of $SO(7,1)$ or $SO(6,2)$ with $c=0$. For $d=5$ Dall'Agata, Inverso and Partipilo \cite{DIP} search all gaugings for critical points with residual symmetry $U(2)$; they say that two of their cases could not be scanned completely. None of the points in their list belongs to $SO(5,1)$ or $SO(4,2)$. For $d=7$ see \cite{PPNW}, the numerical study of all gaugings by Partipilo \cite{Par}, and \cite{C7}, where critical points with $V>0$ are excluded for all gaugings with an action in $6\le d\le9$.
+
+\emph{The geometry.} The splitting theorem is due to Cheeger and Gromoll \cite{CG}. With weights and with an effective dimension smaller than $1$ it is due to Wylie \cite[Corollary~1.3]{Wy}: a complete space that contains a line, with a weight bounded above and a weighted Ricci tensor that is not negative, is a product, and the weight does not depend on the direction of the line. With this corollary the last step of the proof of (a) takes one sentence. We keep the direct proof, because (b) needs its version for finite segments. The inequality (\ref{I}) \emph{at a critical point}, where $\eps=\frac2{d-2}V$, is known as well: De Luca, De Ponti, Mondino and Tomasiello \cite{DDMT}, after De Luca and Tomasiello \cite{DT}, prove it for every warped vacuum whose matter satisfies an energy condition, which the fluxes of supergravity do, with the effective dimension $2-d$. They use it for the masses of particles with spin two.
+
+So the statement ``$V<0$ at every critical point'' in (a) is a combination of \cite{HS}, \cite{DDMT} and \cite{Wy} with the remark that $\{\eta(y,y)=1\}$ has two ends for $q=1$. For $d=7$ even the statement is known. What this paper adds is this remark, the exclusion of $V>0$ for $q=2$ and all scalars, the term $d_DV$ and with it the bound for the slope, the use of the null cone, and the argument with winding curves for $q=2$. We have not found these statements in the literature, but our search was limited, and we do not claim priority.
+
+\emph{How we searched} (26 and 30 December 2026): parts of the texts of \cite{HS,GH,Wy,DDMT,DI1,KN1,CGP,DIP,BHS,Rud}; titles of papers that cite \cite{DI1,HS,GH,HW88,BD,BHS,CGP,DIP} according to INSPIRE; the titles in the arXiv section hep-th from 23 to 30 December 2026; titles in DataCite; and the public collection \texttt{physics-commons} at GitHub, by the words ``splitting theorem'' and ``de Sitter''. We did not search Zenodo, HAL, MathOverflow and theses, and of \cite{HW,HW88,GRW,PPN,PPNW} we read only abstracts.
+
+\section{What is not shown}\label{not}
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \emph{Dyonic parameter $c\ne0$ in $d=4$.} Theorem~\ref{main} (b) does not extend to all $c$: the $SO(6,2)$ theory has critical points with $V>0$ for $c=0.65,0.7,0.8,0.9,1$, all found numerically \cite[Section~9]{C3}. They have tachyons. For $c=0$, $0.5$ and $0.6$ the same search found none. For $SO(7,1)$ with $c\ne0$ we know only points with $V<0$ \cite{DI1}, and the question is open. The proof uses the lift to eleven dimensions, which exists for $c=0$. Inequality (\ref{I}), with $G$ and $\phi$ defined in the same way, fails for $c\ne0$: for $SO(6,2)$ with $c=1$ the origin is a critical point with $V=0$. There $G$ and $\phi$ are the same as for $c=0$, and by (\ref{left}) the left side of (\ref{I}) is $-2$ for $\eta(y,y)=1$, $y=e_1$ and $u$ in a negative direction.
+\item \emph{$V=0$ for $q=2$.} We do not exclude critical points with $V=0$ for $SO(6,2)$ with $c=0$ and $SO(4,2)$. There is none on $SL(N)/SO(N)$ (Section~\ref{table}).
+\item \emph{$SO(5,3)$, $SO(4,4)$, $SO(3,3)$.} The theorem says nothing on how many critical points there are, and nothing on their stability. All points with $V>0$ that we know are unstable.
+\item \emph{Other gaugings} in $d=4$, for example $[SO(p,q)\times SO(p',q')]\ltimes N$ with two symmetric matrices \cite{DI1}.
+\item \emph{Physics.} The theories are classical and have two derivatives; quantum corrections are not considered. The internal spaces are noncompact with infinite volume, so the lifts are not compactifications in the usual sense \cite{GH}. Solutions with rolling scalars are not excluded, and a short phase of accelerated expansion is possible.
+\end{itemize}
+
+\section{The programs}\label{prog}
+The proof of Theorem~\ref{main} is by hand, with the published theorem of \cite{HS} as input for $d=4$ and $d=5$. Two programs (Python, NumPy; less than a minute together) check the steps. Every check prints a line that begins with \texttt{RESULT}, and the exit code is $1$ if one of them fails.
+
+\texttt{identity.py}. (A) Both sides of (\ref{id}) in exact rational arithmetic at $45$ random points for $N=8,6,5$: on hyperboloids, on the null cone, and for degenerate $\eta$. The left side is computed from the Taylor expansion of the metric, not from (\ref{left}). (B) For all $70$ and all $42$ scalars: $E_{7(7)}$ and $E_{6(6)}$ are built in the $\mathbf{56}$ and the $\mathbf{27}$, $V$ is computed from the embedding tensor \cite{dWST,dWST5}, and the quadratic form $Q(\eta)$ on the $36$ or $21$ components of $\eta$ is computed at random points. Its lowest eigenvalue is $0$ up to a relative error of $10^{-13}$, and its rank is $21$ for $d=4$ and $15$ for $d=5$, the number of components of $f$ and $\iota_XF_{(4)}$, and of $f$, the two $\iota_X$ of three-forms and the derivative of the axio-dilaton. If $V$ is changed by $2$ per cent, there are negative eigenvalues. This is an independent test of the input from \cite{HS} and of the signs in (\ref{diff}); it is numerical and no proof.
+
+\texttt{slopes.py}. (A) The constants, the limit in the proof of sharpness, and the critical points on $SL(N)/SO(N)$, exactly. (B) $|\nabla V|/V$ at random points with $V>0$, for all scalars and for all six groups of Theorem~\ref{main}. For $SO(6,2)$ close to the limit the smallest value was $0.8181$, the bound is $0.8164\ldots$. The known de Sitter points of $SO(5,3)$, $SO(4,4)$, $SO(3,3)$ are the controls: there the slope is $0$. (C) The critical points of $SO(6,2)$ with $c=0.65$ and $c=0.9$, from the truncation to three complex scalars of Guarino \cite{Gu}. For $c=0.65$, in the coordinates of \cite{C3}, $t=-0.45892+0.45460\,i$, $u=-0.64162+0.00584\,i$, $v=1.08992+1.09989\,i$, and $V=0.2866$ in the units (\ref{V}).
+
+\paragraph{How it was made.} AI tools were used for assistance in all parts of this work: finding and writing the proofs, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content. Nobody outside the project has checked it.
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{0pt}
+\bibitem{BHS} A.~Baguet, O.~Hohm, H.~Samtleben, Consistent type IIB reductions to maximal 5D supergravity, arXiv:1506.01385.
+\bibitem{BD} W.~H.~Baron, G.~Dall'Agata, Uplifting non-compact gauged supergravities, arXiv:1410.8823.
+\bibitem{BV} A.~Bedroya, C.~Vafa, Trans-Planckian censorship and the swampland, arXiv:1909.11063.
+\bibitem{BFGP} N.~Bobev, T.~Fischbacher, F.~F.~Gautason, K.~Pilch, A cornucopia of AdS$_5$ vacua, JHEP 07 (2020) 240, arXiv:2003.03979.
+\bibitem{C3} A.~Canli, An instability theorem for de Sitter points in the $SO(3)\times\mathbb Z_2$ sector of four-dimensional maximal supergravity, preprint, 2026, \url{https://github.com/arhancanli/quantavane-maximal-supergravity-so3-sector}.
+\bibitem{C5} A.~Canli, Maximal supergravity in five dimensions: non-zero vacuum energy only for five gauge algebras, preprint, 2026, \url{https://github.com/arhancanli/quantavane-five-dimensional-supergravity-vacua}.
+\bibitem{C5dS} A.~Canli, Maximal supergravity in five dimensions with gauge algebra $\sm{so}(5,1)$ or $\sm{so}(4,2)$: no de Sitter critical point with bounded three-form scalars, preprint, 2026, \url{https://github.com/arhancanli/quantavane-five-dimensional-supergravity-de-sitter}.
+\bibitem{C6} A.~Canli, Six maximal supergravities with compact gauge groups in three to eight dimensions have no de Sitter critical points, preprint, version 2.0, 2026, \url{https://github.com/arhancanli/quantavane-six-supergravities-no-de-sitter}.
+\bibitem{C7} A.~Canli, Maximal supergravity has no de Sitter critical points in six or more dimensions, preprint, 2026, \url{https://github.com/arhancanli/quantavane-maximal-supergravity-no-de-sitter}.
+\bibitem{CDIZ} F.~Catino, G.~Dall'Agata, G.~Inverso, F.~Zwirner, On the moduli space of spontaneously broken $N=8$ supergravity, arXiv:1307.4389.
+\bibitem{CG} J.~Cheeger, D.~Gromoll, The splitting theorem for manifolds of nonnegative Ricci curvature, J.\ Differential Geom.\ 6 (1971) 119.
+\bibitem{CFF} I.~M.~Comsa, M.~Firsching, T.~Fischbacher, $SO(8)$ supergravity and the magic of machine learning, JHEP 1908 (2019) 057, arXiv:1906.00207.
+\bibitem{CGP} M.~Cveti\v c, G.~W.~Gibbons, C.~N.~Pope, Ghost-free de Sitter supergravities as consistent reductions of string and M-theory, arXiv:hep-th/0401151.
+\bibitem{DI1} G.~Dall'Agata, G.~Inverso, On the vacua of $N=8$ gauged supergravity in 4 dimensions, Nucl.\ Phys.\ B 859 (2012) 70, arXiv:1112.3345.
+\bibitem{DI2} G.~Dall'Agata, G.~Inverso, de Sitter vacua in $N=8$ supergravity and slow-roll conditions, arXiv:1211.3414.
+\bibitem{DIP} G.~Dall'Agata, G.~Inverso, D.~Partipilo, Old and new vacua of 5D maximal supergravity, JHEP 04 (2021) 039, arXiv:2101.04149.
+\bibitem{DIT} G.~Dall'Agata, G.~Inverso, M.~Trigiante, Evidence for a family of $SO(8)$ gauged supergravity theories, Phys.\ Rev.\ Lett.\ 109 (2012) 201301, arXiv:1209.0760.
+\bibitem{DDMT} G.~B.~De~Luca, N.~De~Ponti, A.~Mondino, A.~Tomasiello, Gravity from thermodynamics: optimal transport and negative effective dimensions, arXiv:2212.02511.
+\bibitem{DT} G.~B.~De~Luca, A.~Tomasiello, Leaps and bounds towards scale separation, arXiv:2104.12773.
+\bibitem{dWN} B.~de~Wit, H.~Nicolai, The consistency of the $S^7$ truncation in $D=11$ supergravity, Nucl.\ Phys.\ B 281 (1987) 211.
+\bibitem{dWST5} B.~de~Wit, H.~Samtleben, M.~Trigiante, The maximal $D=5$ supergravities, Nucl.\ Phys.\ B 716 (2005) 215, arXiv:hep-th/0412173.
+\bibitem{dWST} B.~de~Wit, H.~Samtleben, M.~Trigiante, The maximal $D=4$ supergravities, JHEP 0706 (2007) 049, arXiv:0705.2101.
+\bibitem{Gi} G.~W.~Gibbons, Aspects of supergravity theories, in: Supersymmetry, Supergravity and Related Topics, World Scientific, 1985.
+\bibitem{GH} G.~W.~Gibbons, C.~M.~Hull, De Sitter space from warped supergravity solutions, arXiv:hep-th/0111072.
+\bibitem{Gu} A.~Guarino, CSO$_c$ superpotentials, Nucl.\ Phys.\ B 900 (2015) 501, arXiv:1508.05055.
+\bibitem{GRW} M.~G\"unaydin, L.~J.~Romans, N.~P.~Warner, Compact and non-compact gauged supergravity theories in five dimensions, Nucl.\ Phys.\ B 272 (1986) 598.
+\bibitem{HS} O.~Hohm, H.~Samtleben, Consistent Kaluza-Klein truncations via exceptional field theory, arXiv:1410.8145.
+\bibitem{Hu84} C.~M.~Hull, Phys.\ Lett.\ B 142 (1984) 39 and 148 (1984) 297.
+\bibitem{HW} C.~M.~Hull, N.~P.~Warner, The potentials of the gauged $N=8$ supergravity theories, Nucl.\ Phys.\ B 253 (1985) 675.
+\bibitem{HW88} C.~M.~Hull, N.~P.~Warner, Noncompact gaugings from higher dimensions, Class.\ Quant.\ Grav.\ 5 (1988) 1517.
+\bibitem{KN1} H.~Kodama, M.~Nozawa, Classification and stability of vacua in maximal gauged supergravity, JHEP 1301 (2013) 045, arXiv:1210.4238.
+\bibitem{MN} J.~M.~Maldacena, C.~N\'u\~nez, Supergravity description of field theories on curved manifolds and a no go theorem, arXiv:hep-th/0007018.
+\bibitem{NP} H.~Nicolai, K.~Pilch, Consistent truncation of $d=11$ supergravity on AdS$_4\times S^7$, arXiv:1112.6131.
+\bibitem{Par} D.~Partipilo, New methods for old problems: vacua of maximal $D=7$ supergravities, JHEP 09 (2022) 096, arXiv:2205.06245.
+\bibitem{PPN} M.~Pernici, K.~Pilch, P.~van~Nieuwenhuizen, Gauged maximally extended supergravity in seven dimensions, Phys.\ Lett.\ B 143 (1984) 103.
+\bibitem{PPNW} M.~Pernici, K.~Pilch, P.~van~Nieuwenhuizen, N.~P.~Warner, Noncompact gaugings and critical points of maximal supergravity in seven dimensions, Nucl.\ Phys.\ B 249 (1985) 381.
+\bibitem{Rud} T.~Rudelius, Asymptotic observables and the swampland, arXiv:2106.09026.
+\bibitem{Wy} W.~Wylie, A warped product version of the Cheeger-Gromoll splitting theorem, arXiv:1506.03800.
+\end{thebibliography}
+\end{document}
